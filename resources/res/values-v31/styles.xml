@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DRTLaunchTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#020b1b</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:statusBarColor">#020b1b</item>
+        <item name="android:navigationBarColor">#020b1b</item>
+        <item name="android:windowSplashScreenBackground">#020b1b</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#020b1b</item>
+    </style>
+</resources>

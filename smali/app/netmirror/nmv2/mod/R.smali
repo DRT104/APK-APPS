@@ -1,0 +1,17 @@
+###### Class app.netmirror.nmv2.mod.R is created by jadx
+###### Class app.netmirror.nmv2.mod.R.anim is created by jadx
+###### Class app.netmirror.nmv2.mod.R.animator is created by jadx
+###### Class app.netmirror.nmv2.mod.R.attr is created by jadx
+###### Class app.netmirror.nmv2.mod.R.bool is created by jadx
+###### Class app.netmirror.nmv2.mod.R.color is created by jadx
+###### Class app.netmirror.nmv2.mod.R.dimen is created by jadx
+###### Class app.netmirror.nmv2.mod.R.drawable is created by jadx
+###### Class app.netmirror.nmv2.mod.R.id is created by jadx
+###### Class app.netmirror.nmv2.mod.R.integer is created by jadx
+###### Class app.netmirror.nmv2.mod.R.interpolator is created by jadx
+###### Class app.netmirror.nmv2.mod.R.layout is created by jadx
+###### Class app.netmirror.nmv2.mod.R.mipmap is created by jadx
+###### Class app.netmirror.nmv2.mod.R.raw is created by jadx
+###### Class app.netmirror.nmv2.mod.R.string is created by jadx
+###### Class app.netmirror.nmv2.mod.R.style is created by jadx
+###### Class app.netmirror.nmv2.mod.R.xml is created by jadx

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:icon="@mipmap/ic_launcher"
+        android:enabled="true"
+        android:shortcutId="offline_downloads"
+        android:shortcutShortLabel="@string/nm_offline_short"
+        android:shortcutLongLabel="@string/nm_offline_long">
+        <intent
+            android:targetPackage="app.netmirror.nmv2.mod"
+            android:action="android.intent.action.VIEW"
+            android:targetClass="mod.netmirror.OfflineActivity"/>
+    </shortcut>
+</shortcuts>

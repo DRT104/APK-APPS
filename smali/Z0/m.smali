@@ -1,0 +1,15 @@
+###### Class p101z0.m (z0.m)
+.class public interface abstract Lz0/m;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a()V
+.end method
+
+.method public abstract b()V
+.end method
+
+.method public abstract c()V
+.end method
