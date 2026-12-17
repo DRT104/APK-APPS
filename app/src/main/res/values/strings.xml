@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DRT</string>
+    <string name="nm_offline_short">Offline downloads</string>
+    <string name="nm_offline_long">Watch saved videos offline</string>
+
+    <string name="cd_drt_logo">DRT Cinema Logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_offline_downloads">Offline downloads</string>
+    <string name="cd_settings">Preferences</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_search">Quick search</string>
+    <string name="cd_play_pause">Play or pause</string>
+    <string name="cd_rewind">Rewind 10 seconds</string>
+    <string name="cd_forward">Forward 10 seconds</string>
+    <string name="cd_fullscreen">Toggle fullscreen</string>
+    <string name="cd_pip">Picture in Picture</string>
+    <string name="cd_lock_controls">Lock player controls</string>
+    <string name="cd_unlock_controls">Unlock player controls</string>
+    <string name="cd_night_dim">Night dim overlay</string>
+    <string name="cd_fit_mode">Toggle video aspect fit</string>
+    <string name="cd_audio_subtitles">Audio and subtitles</string>
+    <string name="cd_speed">Playback speed</string>
+    <string name="cd_sleep_timer">Sleep timer</string>
+    <string name="cd_download_stream">Download current video</string>
+    <string name="cd_next_episode">Next episode</string>
+    <string name="cd_delete_download">Delete download</string>
+    <string name="cd_pause_download">Pause download</string>
+    <string name="cd_resume_download">Resume download</string>
+    <string name="cd_retry_download">Retry download</string>
+
+    <string name="startup_skip">Skip Intro</string>
+    <string name="startup_offline_title">No Internet Connection</string>
+    <string name="startup_offline_subtitle">Browse your downloaded movies and series offline, or retry connecting to the streaming portal.</string>
+    <string name="startup_watch_offline">Watch Offline Downloads</string>
+    <string name="startup_retry_online">Retry Connection</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_search">Explore</string>
+    <string name="nav_downloads">Offline</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="offline_title">Offline Downloads</string>
+    <string name="offline_empty_title">No Offline Downloads Yet</string>
+    <string name="offline_empty_subtitle">Tap Download while playing a movie or episode, or add a direct/HLS stream link to save it for offline playback.</string>
+    <string name="offline_add_url">Add Stream / Media URL</string>
+    <string name="offline_tab_all">All</string>
+    <string name="offline_tab_movies">Movies</string>
+    <string name="offline_tab_series">Series</string>
+    <string name="offline_tab_active">Active</string>
+
+    <string name="download_options_title">Download Options</string>
+    <string name="download_quality_label">Video Quality</string>
+    <string name="download_audio_label">Audio Track</string>
+    <string name="download_title_label">Title</string>
+    <string name="download_series_label">Series Name (Optional)</string>
+    <string name="download_episode_label">Episode Label (Optional)</string>
+    <string name="download_estimated_size">Estimated size: %1$s</string>
+    <string name="download_start">Start Download</string>
+    <string name="download_cancel">Cancel</string>
+    <string name="download_channel_name">Offline Media Downloads</string>
+    <string name="download_channel_desc">Shows progress and controls for offline video and HLS downloads</string>
+
+    <string name="settings_title">Cinema Preferences</string>
+    <string name="settings_portal_url">Streaming Portal URL</string>
+    <string name="settings_night_dim">Night Dim Filter</string>
+    <string name="settings_night_dim_level">Dim Intensity</string>
+    <string name="settings_skip_intro">Fast Startup (Skip Intro Video)</string>
+    <string name="settings_wifi_only">Download on Wi-Fi Only</string>
+    <string name="settings_default_quality">Preferred Download Quality</string>
+    <string name="settings_clear_cache">Clear Web &amp; Thumbnail Cache</string>
+    <string name="settings_cache_cleared">Cache cleared</string>
+</resources>

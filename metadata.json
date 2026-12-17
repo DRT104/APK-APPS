@@ -1,0 +1,8 @@
+{
+  "name": "DRT",
+  "description": "Cinema streaming browser with native embedded video controls, HLS and direct offline download manager, and offline video player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

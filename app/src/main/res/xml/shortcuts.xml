@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="offline_downloads"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/nm_offline_short"
+        android:shortcutLongLabel="@string/nm_offline_long">
+        <intent
+            android:action="com.example.action.OFFLINE_DOWNLOADS"
+            android:targetPackage="com.aistudio.drtcinema.kxmqzp"
+            android:targetClass="com.example.MainActivity" />
+    </shortcut>
+</shortcuts>
